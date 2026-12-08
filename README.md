@@ -1,19 +1,16 @@
-\<h1 align="center">L.B.Sai Subrahmanyam\</h1>
+\<h1 align="center">L. Bala Sai Subrahmanyam\</h1>
 
-\<h3 align="center">AI & ML Engineer | Python Developer | Machine Learning Enthusiast\</h3>
+\<h3 align="center">Aspiring Full Stack Developer | B.Tech in Artificial Intelligence & Data Science\</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/lbsaisubrahmanyam/](https://www.linkedin.com/in/lbsaisubrahmanyam/)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/LBSaiSubrahmanyam](https://github.com/LBSaiSubrahmanyam)">GitHub\</a>
-\</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/lbsaisubrahmanyam/](https://www.linkedin.com/in/lbsaisubrahmanyam/)">LinkedIn\</a> •   \<a href="[https://github.com/LBSaiSubrahmanyam](https://github.com/LBSaiSubrahmanyam)">GitHub\</a> \</p>
 
 ---
 
 ## Professional Summary
 
-Computer Science graduate specializing in Artificial Intelligence and Machine Learning, with an interest in Python development, machine learning, and intelligent software solutions.
+B.Tech graduate in Artificial Intelligence and Data Science, currently enhancing technical skills in Full Stack Development, with a focus on both frontend and backend technologies.
 
-Focused on building practical applications, improving problem-solving skills, and continuously exploring emerging technologies.
+Developing expertise in building responsive user interfaces, designing server-side applications, integrating databases, and developing end-to-end web solutions. Interested in applying programming and problem-solving skills to create scalable, efficient, and user-focused applications.
 
 ## Technical Skills
 
@@ -21,13 +18,21 @@ Focused on building practical applications, improving problem-solving skills, an
 
 - Python, Java, SQL
 
-**Web Technologies**
+**Frontend Development**
 
-- HTML, CSS, JavaScript, Flask
+- HTML, CSS, JavaScript
 
-**Machine Learning & Data Science**
+**Backend Development**
 
-- Scikit-learn, Pandas, NumPy, Matplotlib
+- Python, Flask
+
+**Database**
+
+- SQL, SQLite
+
+**AI & Data Science**
+
+- Machine Learning, Scikit-learn, Pandas, NumPy, Matplotlib
 
 **Tools & Platforms**
 
@@ -39,27 +44,24 @@ Focused on building practical applications, improving problem-solving skills, an
 
 ### 1. AI Fitness Trainer
 
-A Flask-based fitness application designed to support fitness learning and workout-related activities.
+A Flask-based web application designed to support fitness learning and workout-related activities.
+Provides an interactive platform for users to explore fitness features and improve their workout experience.
 
 [View Repository](https://github.com/lbalasai/Ai_Fitness_Trainer)
 
 ### 2. Water Quality Prediction
 
-A machine learning project focused on water quality analysis and prediction using ML algorithms.
+A machine learning project that analyzes water quality parameters to predict water potability.
+Implements data preprocessing, visualization, and ML algorithms for predictive analysis.
 
 [View Repository](https://github.com/lbalasai/Data-Driven-Analysis-and-Forecasting-of-aqua-quality-using-Machine-Learning-Models)
 
-### 3. AI Resume Screening System
+### 3. Online Learning Platform
 
-A Streamlit-based application that analyzes resumes and provides ATS-style scoring.
+A web-based learning platform developed using Flask, SQLAlchemy, and SQLite.
+Provides a structured environment for accessing learning content and managing educational activities.
 
-[View Repository](https://github.com/LBSaiSubrahmanyam)
-
-### 4. Car Price Prediction
-
-A machine learning project for predicting car prices using data analysis and predictive modeling.
-
-[View Repository](https://github.com/lbalasai/Car-Price-Prediction-ML)
+[View Repository](https://github.com/lbalasai/online-learning-platform-project)
 
 ---
 
