@@ -1,6 +1,6 @@
-\<h1 align="center">L. Bala Sai Subrahmanyam\</h1>
+<h1 align="center">L. Bala Sai Subrahmanyam\</h1>
 
-\<h3 align="center">Aspiring Full Stack Developer | B.Tech in Artificial Intelligence & Data Science\</h3>
+<h3 align="center">Aspiring Full Stack Developer | B.Tech in Artificial Intelligence & Data Science\</h3>
 
 \<p align="center">   \<a href="[https://www.linkedin.com/in/lbsaisubrahmanyam/](https://www.linkedin.com/in/lbsaisubrahmanyam/)">LinkedIn\</a> •   \<a href="[https://github.com/LBSaiSubrahmanyam](https://github.com/LBSaiSubrahmanyam)">GitHub\</a> \</p>
 
